@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Striker26.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/Striker26-EN.html"
+    }
+  ]
+}
